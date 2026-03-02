@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Soulmate Munni ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family:'Poppins',sans-serif;
+overflow:hidden;
+}
+
+/* Floating Hearts */
+.heart{
+position:absolute;
+width:18px;
+height:18px;
+background:red;
+transform:rotate(45deg);
+animation:float 6s linear infinite;
+}
+.heart:before,.heart:after{
+content:'';
+position:absolute;
+width:18px;
+height:18px;
+background:red;
+border-radius:50%;
+}
+.heart:before{top:-9px;left:0;}
+.heart:after{left:-9px;top:0;}
+
+@keyframes float{
+0%{transform:translateY(100vh) rotate(45deg);opacity:1;}
+100%{transform:translateY(-10vh) rotate(45deg);opacity:0;}
+}
+
+.book{
+width:95%;
+max-width:420px;
+height:550px;
+position:relative;
+perspective:1500px;
+}
+
+.page{
+position:absolute;
+width:100%;
+height:100%;
+background:white;
+border-radius:15px;
+padding:30px;
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+transform-origin:left;
+transition:1s;
+backface-visibility:hidden;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.page h1{
+font-family:'Dancing Script',cursive;
+color:#ff4e8a;
+margin-bottom:15px;
+}
+
+.page p{
+font-size:15px;
+line-height:1.6;
+color:#444;
+}
+
+.buttons{
+margin-top:20px;
+display:flex;
+gap:10px;
+}
+
+button{
+padding:8px 18px;
+border:none;
+background:#ff4e8a;
+color:white;
+border-radius:20px;
+cursor:pointer;
+}
+button:hover{background:#ff2e6d;}
+
+@media(max-width:480px){
+.book{height:500px;}
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for(let i=0;i<15;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*3)+"s";
+heart.style.opacity=Math.random();
+document.body.appendChild(heart);
+}
+</script>
+
+<div class="book">
+
+<!-- Page 1 -->
+<div class="page">
+<h1>Dear Soulmate ❤️</h1>
+<p>Main maanta hoon ke meri wajah se aap naraz hain.  
+Lekin yaqeen maaniye, mera irada kabhi bhi aapko hurt karna nahi tha.</p>
+<div class="buttons">
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 2 -->
+<div class="page">
+<h1>Meri Galti</h1>
+<p>Meri baaton ne shayad aapko takleef di.  
+Is baat ka mujhe dil se afsos hai.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+<h1>Aap Ki Ahmiyat</h1>
+<p>Aap sirf meri mohabbat nahi,  
+meri sukoon bhi hain.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+<h1>Regret</h1>
+<p>Har roz main sochta hoon  
+kaash main woh lafz na kehta.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 5 -->
+<div class="page">
+<h1>Promise</h1>
+<p>Main wada karta hoon  
+ke aap ke liye khud ko better banaunga.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 6 -->
+<div class="page">
+<h1>Miss You</h1>
+<p>Aap ki khamoshi mujhe sabse zyada chubh rahi hai.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 7 -->
+<div class="page">
+<h1>Dil Se</h1>
+<p>Mera pyaar sachha hai.  
+Meri galti real thi.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 8 -->
+<div class="page">
+<h1>Ek Mauka</h1>
+<p>Agar aap mujhe ek chance dein,  
+main sab theek karne ki puri koshish karunga.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 9 -->
+<div class="page">
+<h1>Aap Ki Muskurahat</h1>
+<p>Aap ki muskurahat meri jeet hai,  
+aur aap ki narazgi meri saza.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+<button onclick="nextPage()">Next</button>
+</div>
+</div>
+
+<!-- Page 10 -->
+<div class="page">
+<h1>I Am Truly Sorry 💌</h1>
+<p>Soulmate…  
+Dil se maafi chahta hoon.  
+Please mujhe maaf kar dijiye.</p>
+<div class="buttons">
+<button onclick="prevPage()">Back</button>
+</div>
+</div>
+
+</div>
+
+<script>
+let pages=document.querySelectorAll(".page");
+let current=0;
+
+pages.forEach((page,index)=>{
+page.style.zIndex=pages.length-index;
+});
+
+function nextPage(){
+if(current<pages.length){
+pages[current].style.transform="rotateY(-180deg)";
+current++;
+}
+}
+
+function prevPage(){
+if(current>0){
+current--;
+pages[current].style.transform="rotateY(0deg)";
+}
+}
+</script>
+
+</body>
+</html>
